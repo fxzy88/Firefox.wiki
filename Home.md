@@ -5,7 +5,7 @@
 
 ***
 
-* [GoAgent](https://github.com/fxzy88/GoAgent/wiki)
+* [主页](https://github.com/fxzy88/GoAgent/wiki)
 * [MAC OS](https://github.com/fxzy88/MAC-OS/wiki)
 * [Shadowsocks](https://github.com/fxzy88/Shadowsocks/wiki/Shadowsocks)
 * [XX-net](https://github.com/XX-net/XX-Net/wiki)
